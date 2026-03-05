@@ -1,0 +1,16 @@
+{
+    "version": "1.0",
+    "last_updated": "2026-03-05",
+    "scripts": {
+        "730": {
+            "name": "Counter-Strike 2",
+            "version": "1.0.0",
+            "updated": "2026-03-01"
+        },
+        "570": {
+            "name": "Dota 2",
+            "version": "1.0.0",
+            "updated": "2026-03-01"
+        }
+    }
+}
